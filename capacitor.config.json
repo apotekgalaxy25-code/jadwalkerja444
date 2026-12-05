@@ -1,0 +1,7 @@
+{
+  "appId": "id.apotek.absensigaji",
+  "appName": "Absensi dan Gaji",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false, "backgroundColor": "#f2f2f7" }
+}
